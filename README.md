@@ -1,7 +1,7 @@
 # logs-2026
 
 Robot log storage for FRC team 6324, 2026 season. The team log viewer at
-https://salemrobotics.github.io/log-viewer/ fetches files from this repo at runtime
+https://frc6324.com/log-viewer/ fetches files from this repo at runtime
 (via raw.githubusercontent.com). No Git LFS is used.
 
 ## Adding logs
